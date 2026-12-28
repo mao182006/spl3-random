@@ -41,7 +41,7 @@ h1 {
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 0 15px rgba(173, 204, 0, 0.4); /* 結果ボックスの光の色 */
+  box-shadow: 0 0 15px rgba(204, 201, 0, 0.4); /* 結果ボックスの光の色 */
   margin-bottom: 8px;
 }
 
@@ -136,13 +136,13 @@ h1 {
 
 /* リセットボタン：蛍光ピンク */
 .reset-btn {
-  background-color: #ff007f; /* リセットボタンの背景色 */
-  border-color: #ff3399;     /* リセットボタンの枠線色 */
+  background-color: #fb01018c; /* リセットボタンの背景色 */
+  border-color: #ff333380;     /* リセットボタンの枠線色 */
   color: #ffffff;            /* リセットボタンの文字色 */
 }
 
 .reset-btn:hover {
-  background-color: #e60073; /* リセットボタン（ホバー時）の背景色 */
+  background-color: #e600007e; /* リセットボタン（ホバー時）の背景色 */
 }
 
 /* データセットエリア */
@@ -157,7 +157,7 @@ h1 {
     font-size: 0.85rem;
     font-weight: bold;
     cursor: pointer;
-    color: #becc00; /* データセット見出しの文字色 */
+    color: #ccc200; /* データセット見出しの文字色 */
     user-select: none;
   }
 }
@@ -177,7 +177,7 @@ h1 {
   display: flex;
   flex-direction: column;
   gap: 6px;
-  border-left: 3px solid #becc00; /* データセットカード左端の線色 */
+  border-left: 3px solid #ccc900; /* データセットカード左端の線色 */
 }
 
 .dataset-header {
