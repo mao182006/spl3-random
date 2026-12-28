@@ -30,7 +30,7 @@ h1 {
 /* 結果表示ボックス */
 .result-box {
   background: #1e1e1e;       /* 結果ボックスの背景色 */
-  border: 3px solid #ccc500; /* 結果ボックスの枠線色（蛍光イエロー） */
+  border: 3px solid #ccc500; /* 結果ボックスの枠線色 */
   border-radius: 12px;
   padding: 15px;
   text-align: center;
@@ -41,7 +41,7 @@ h1 {
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 0 15px rgba(173, 204, 0, 0.4); /* 結果ボックスの光の色（蛍光イエロー） */
+  box-shadow: 0 0 15px rgba(173, 204, 0, 0.4); /* 結果ボックスの光の色 */
   margin-bottom: 8px;
 }
 
@@ -52,11 +52,11 @@ h1 {
   margin-bottom: 12px;
 }
 
-/* くじ引きメインボタン（蛍光ブルー） */
+/* くじ引きメインボタン */
 .draw-btn {
   width: 100%;
-  background-color: #001bcc; /* くじを引くボタンの背景色（蛍光ブルー） */
-  color: #ffffff;            /* くじを引くボタンの文字色（白） */
+  background-color: #001bcc; /* くじを引くボタンの背景色 */
+  color: #ffffff;            /* くじを引くボタンの文字色 */
   border: none;
   border-radius: 12px;
   padding: 15px;
@@ -65,18 +65,18 @@ h1 {
   letter-spacing: 2px;
   cursor: pointer;
   margin-bottom: 14px;
-  box-shadow: 0 5px 0 #120088, 0 0 15px rgba(0, 3, 204, 0.5); /* くじを引くボタンの影色（蛍光イエロー） */
+  box-shadow: 0 5px 0 #120088, 0 0 15px rgba(0, 3, 204, 0.5); /* くじを引くボタンの影色 */
   transition: transform 0.1s, box-shadow 0.1s, background-color 0.2s;
   text-shadow: 0 1px 1px rgba(255, 255, 255, 0.3); /* くじを引く文字の影色 */
 }
 
 .draw-btn:hover {
-  background-color: #d3e600; /* くじを引くボタン（ホバー時）の背景色 */
+  background-color: #0400e6; /* くじを引くボタン（ホバー時）の背景色 */
 }
 
 .draw-btn:active {
   transform: translateY(3px);
-  box-shadow: 0 2px 0 #000088, 0 0 8px rgba(180, 204, 0, 0.3); /* くじを引くボタン（押下時）の影色 */
+  box-shadow: 0 2px 0 #000088, 0 0 8px rgba(20, 0, 204, 0.3); /* くじを引くボタン（押下時）の影色 */
 }
 
 /* 一括操作ボタンエリア */
@@ -103,7 +103,7 @@ h1 {
 
 /* 保存ボタン：水色 */
 .save-quick-btn {
-  background-color: #00bcd4; /* 保存ボタンの背景色（水色） */
+  background-color: #00bcd4; /* 保存ボタンの背景色 */
   border-color: #26c6da;     /* 保存ボタンの枠線色 */
   color: #000000;            /* 保存ボタンの文字色 */
 }
@@ -114,7 +114,7 @@ h1 {
 
 /* 全選択ボタン：灰色 */
 .select-all-btn {
-  background-color: #444444; /* 全選択ボタンの背景色（灰色） */
+  background-color: #444444; /* 全選択ボタンの背景色 */
   border-color: #555555;     /* 全選択ボタンの枠線色 */
   color: #ffffff;            /* 全選択ボタンの文字色 */
 }
@@ -125,7 +125,7 @@ h1 {
 
 /* 全解除ボタン：灰色 */
 .deselect-all-btn {
-  background-color: #444444; /* 全解除ボタンの背景色（灰色） */
+  background-color: #444444; /* 全解除ボタンの背景色 */
   border-color: #555555;     /* 全解除ボタンの枠線色 */
   color: #ffffff;            /* 全解除ボタンの文字色 */
 }
@@ -136,7 +136,7 @@ h1 {
 
 /* リセットボタン：蛍光ピンク */
 .reset-btn {
-  background-color: #ff007f; /* リセットボタンの背景色（蛍光ピンク） */
+  background-color: #ff007f; /* リセットボタンの背景色 */
   border-color: #ff3399;     /* リセットボタンの枠線色 */
   color: #ffffff;            /* リセットボタンの文字色 */
 }
@@ -157,7 +157,7 @@ h1 {
     font-size: 0.85rem;
     font-weight: bold;
     cursor: pointer;
-    color: #66cc00; /* データセット見出しの文字色（蛍光グリーン） */
+    color: #becc00; /* データセット見出しの文字色 */
     user-select: none;
   }
 }
@@ -177,7 +177,7 @@ h1 {
   display: flex;
   flex-direction: column;
   gap: 6px;
-  border-left: 3px solid #becc00; /* データセットカード左端の線色（蛍光グリーン） */
+  border-left: 3px solid #becc00; /* データセットカード左端の線色 */
 }
 
 .dataset-header {
@@ -203,7 +203,7 @@ h1 {
   padding: 2px 4px;
 
   &:hover {
-    color: #becc00; /* 編集ボタン（ホバー時）の文字色（蛍光グリーン） */
+    color: #becc00; /* 編集ボタン（ホバー時）の文字色 */
   }
 }
 
@@ -218,9 +218,9 @@ h1 {
 }
 
 .ds-save {
-  background: #333333; /* 個別保存ボタンの背景色（暗い灰色） */
-  color: #c2cc00;      /* 個別保存ボタンの文字色（蛍光グリーン） */
-  border: 1px solid #c5cc00; /* 個別保存ボタンの枠線（蛍光グリーン） */
+  background: #333333; /* 個別保存ボタンの背景色 */
+  color: #c2cc00;      /* 個別保存ボタンの文字色 */
+  border: 1px solid #c5cc00; /* 個別保存ボタンの枠線 */
   flex: 1;
 }
 
@@ -229,8 +229,8 @@ h1 {
 }
 
 .ds-load {
-  background: #becc00; /* 読み込むボタンの背景色（蛍光グリーン） */
-  color: #000000;      /* 読み込むボタンの文字色（黒） */
+  background: #becc00; /* 読み込むボタンの背景色 */
+  color: #000000;      /* 読み込むボタンの文字色 */
   flex: 1;
 }
 
@@ -269,7 +269,7 @@ h1 {
   gap: 8px;
 
   input[type="checkbox"] {
-    accent-color: #becc00; /* カテゴリチェックのチェック色（蛍光グリーン） */
+    accent-color: #becc00; /* カテゴリチェックのチェック色 */
     margin: 0;
     width: 15px;
     height: 15px;
@@ -293,7 +293,7 @@ h1 {
   color: #dddddd; /* 武器名の文字色 */
 
   input[type="checkbox"] {
-    accent-color: #c2cc00; /* 個別武器チェックのチェック色（蛍光グリーン） */
+    accent-color: #c2cc00; /* 個別武器チェックのチェック色 */
     margin-top: 2px;
     cursor: pointer;
     width: 14px;
@@ -316,8 +316,8 @@ h1 {
   bottom: 20px;
   left: 50%;
   transform: translateX(-50%) translateY(100px);
-  background: #bbcc00; /* 通知ポップアップの背景色（蛍光グリーン） */
-  color: #000000;      /* 通知ポップアップの文字色（黒） */
+  background: #bbcc00; /* 通知ポップアップの背景色 */
+  color: #000000;      /* 通知ポップアップの文字色*/
   font-weight: bold;
   padding: 10px 20px;
   border-radius: 20px;
@@ -326,7 +326,7 @@ h1 {
   transition: all 0.3s ease;
   pointer-events: none;
   z-index: 1000;
-  box-shadow: 0 4px 15px rgba(187, 204, 0, 0.4); /* 通知ポップアップの影色（蛍光グリーン） */
+  box-shadow: 0 4px 15px rgba(187, 204, 0, 0.4); /* 通知ポップアップの影色 */
 
   &.show {
     transform: translateX(-50%) translateY(0);
