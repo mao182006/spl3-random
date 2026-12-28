@@ -103,13 +103,13 @@ h1 {
 
 /* 保存ボタン：水色 */
 .save-quick-btn {
-  background-color: #00bbd47d; /* 保存ボタンの背景色 */
-  border-color: #26c5da85;     /* 保存ボタンの枠線色 */
+  background-color: #00bbd49d; /* 保存ボタンの背景色 */
+  border-color: #26c5daba;     /* 保存ボタンの枠線色 */
   color: #ffffff;            /* 保存ボタンの文字色 */
 }
 
 .save-quick-btn:hover {
-  background-color: #00abc188; /* 保存ボタン（ホバー時）の背景色 */
+  background-color: #00abc1b5; /* 保存ボタン（ホバー時）の背景色 */
 }
 
 /* 全選択ボタン：灰色 */
