@@ -1,85 +1,112 @@
 const weaponCategories = {
   "シューター": [ 
-    "ボールドマーカー", "ボールドマーカーネオ", "ボールドマーカー7",
-    "わかばシューター", "もみじシューター","おちばシューター", 
+    "ボールドマーカー", "ボールドマーカーネオ",
+    "わかばシューター", "もみじシューター",
+    "シャープマーカー", "シャープマーカーネオ","シャープマーカー GECK",
+    "プロモデラーMG", "プロモデラーRG", "プロモデラー彩", 
+    "スプラシューター", "スプラシューター コラボ", "スプラシューター煌",
     "ヒーローシューター レプリカ",
-    "シャープマーカー", "シャープマーカーネオ",
-    "プロモデラーMG", "プロモデラーRG", "プロモデラーPG", 
-    "スプラシューター", "スプラシューター コラボ", "スプラシューター ベッチュー",
-    ".52ガロン", ".52ガロンデコ", ".52ガロンベッチュー",
-    "N-ZAP85", "N-ZAP89", "N-ZAP83",
-    "プライムシューター", "プライムシューター コラボ", "プライムシューター ベッチュー",
-    ".96ガロン", ".96ガロンデコ",
-    "ジェットスイーパー", "ジェットスイーパー カスタム"
-  ],
-  "ブラスター": [
-    "ノヴァブラスター", "ノヴァブラスターネオ", "ノヴァブラスター ベッチュー",
-    "ヒーローブラスター レプリカ",
-    "ホットブラスター", "ホットブラスター カスタム",
-    "ロングブラスター", "ロングブラスター カスタム", "ロングブラスター ネクロ",
-    "クラッシュブラスター", "クラッシュブラスター ネオ", 
-    "ラピッドブラスター", "ラピッドブラスター デコ", "ラピッドブラスター ベッチュー", 
-    "Rブラスターエリート", "Rブラスターエリート デコ",
-    "L3リールガン", "L3リールガンD", "L3リールガン ベッチュー",
-    "H3リールガン", "H3リールガンD", "H3リールガン チェリー",
-    "ボトルガイザー", "ボトルガイザー フォイル"
+    ".52ガロン", ".52ガロンデコ",
+    "N-ZAP85", "N-ZAP89",
+    "プライムシューター", "プライムシューター コラボ", "プライムシューター FRZN",
+    ".96ガロン", ".96ガロンデコ",".96ガロン爪",
+    "ジェットスイーパー", "ジェットスイーパー カスタム", "ジェットスイーパー COBR",
+    "スペースシューター", "スペースシューター コラボ", 
+    "L3リールガン", "L3リールガンD", "L3リールガン箔",
+    "H3リールガン", "H3リールガンD", "H3リールガンSNAK", 
+    "ボトルガイザー", "ボトルガイザー フォイル", 
+    "オーダーシューター レプリカ", "オクタシューター レプリカ", "PETシューター レプリカ"
   ],
   "ローラー": [
     "ヒーローローラー レプリカ", 
-    "カーボンローラー", "カーボンローラー デコ",
-    "スプラローラー", "スプラローラーコラボ", "スプラローラー ベッチュー",
-    "ダイナモローラー", "ダイナモローラー テスラ", "ダイナモローラー ベッチュー",
-    "ヴァリアブルローラー", "ヴァリアブルローラー フォイル"
-  ],
-  "フデ": [
-    "パブロ", "パブロ・ヒュー", "パーマネント・パブロ",
-    "ホクサイ", "ホクサイ・ヒュー", "ホクサイベッチュー", 
-    "ヒーローブラシ レプリカ"
+    "カーボンローラー", "カーボンローラー デコ", "カーボンローラー ANGL", 
+    "スプラローラー", "スプラローラーコラボ", 
+    "ダイナモローラー", "ダイナモローラー テスラ", "ダイナモローラー冥",
+    "ヴァリアブルローラー", "ヴァリアブルローラー フォイル", 
+    "ワイドローラー", "ワイドローラーコラボ", "ワイドローラー惑", 
+    "オーダーローラー レプリカ"
   ],
   "チャージャー": [
-    "スクイックリンα", "スクイックリンβ", "スクイックリンγ",
-    "スプラチャージャー", "スプラチャージャー コラボ", "スプラチャージャー ベッチュー",
-    "スプラスコープ", "スプラスコープ コラボ", "スプラスコープ ベッチュー",
+    "スクイックリンα", "スクイックリンβ", 
+    "スプラチャージャー", "スプラチャージャー コラボ", "スプラチャージャー FRST",
+    "スプラスコープ", "スプラスコープ コラボ", "スプラスコープ FRST",
     "リッター4K", "リッター4Kカスタム",
-    "ヒーローチャージャー レプリカ", 
     "4Kスコープ", "4Kスコープカスタム",
-    "14式竹筒銃・甲", "14式竹筒銃・乙", "14式竹筒銃・丙",
-    "ソイチューバー", "ソイチューバー カスタム"
+    "14式竹筒銃・甲", "14式竹筒銃・乙", 
+    "ソイチューバー", "ソイチューバー カスタム", 
+    "R-PEN/5H", "R-PEN/5B", 
+    "オーダーチャージャー レプリカ"
   ],
   "スロッシャー": [
-    "バケットスロッシャー", "バケットスロッシャー デコ", "バケットスロッシャー ソーダ",
-    "ヒーロースロッシャー レプリカ", 
-    "ヒッセン", "ヒッセン・ヒュー",
-    "スクリュースロッシャー", "スクリュースロッシャーネオ", "スクリュースロッシャーベッチュー",
+    "バケットスロッシャー", "バケットスロッシャー デコ", 
+    "ヒッセン", "ヒッセン・ヒュー", "ヒッセンASH", 
+    "スクリュースロッシャー", "スクリュースロッシャー ネオ", 
     "オーバーフロッシャー", "オーバーフロッシャー デコ",
-    "エクスプロッシャー", "エクスプロッシャー カスタム"
+    "エクスプロッシャー", "エクスプロッシャー カスタム", 
+    "モップリン", "モップリンD", "モップリン角", 
+    "オーダースロッシャー レプリカ"
   ],
   "スピナー": [
-    "スプラスピナー", "スプラスピナー コラボ", "スプラスピナー ベッチュー",
-    "バレルスピナー", "バレルスピナー デコ", "バレルスピナー リミックス",
-    "ヒーロースピナー レプリカ", 
-    "ハイドラント", "ハイドラントカスタム",
+    "スプラスピナー", "スプラスピナー コラボ", "スプラスピナー PYTN",
+    "バレルスピナー", "バレルスピナー デコ", 
+    "ハイドラント", "ハイドラント カスタム", "ハイドラント圧", 
     "クーゲルシュライバー", "クーゲルシュライバー ・ヒュー", 
-    "ノーチラス47", "ノーチラス79"
+    "ノーチラス47", "ノーチラス79", 
+    "イグザミナー", "イグザミナー ・ヒュー", 
+    "オーダースピナーレプリカ"
   ],
   "マニューバー": [
-    "スパッタリー", "スパッタリー・ ヒュー", "スパッタリークリア",
-    "スプラマニューバー", "スプラマニューバー コラボ", "スプラマニューバー ベッチュー",
-    "ケルビン525", "ケルビン525デコ", "ケルビン525 ベッチュー",
-    "デュアルスイーパー", "デュアルスイーパー カスタム",
-    "ヒーローマニューバー レプリカ",
-    "クアッドホッパー ブラック", "クアッドホッパー ホワイト"
+    "スパッタリー", "スパッタリー・ ヒュー", "スパッタリーOWL",
+    "スプラマニューバー", "スプラマニューバー コラボ", "スプラマニューバー 耀",
+    "ケルビン525", "ケルビン525デコ", 
+    "デュアルスイーパー", "デュアルスイーパー カスタム", "デュアルスイーパー 蹄", 
+    "クアッドホッパー ブラック", "クアッドホッパー ホワイト", 
+    "ガエンFF", "ガエンFF カスタム", 
+    "オーダーマニューバーレプリカ"
   ],
   "シェルター": [
-    "ヒーローシェルター レプリカ",
     "パラシェルター", "パラシェルター ソレーラ", 
-    "キャンピングシェルター", "キャンピングシェルターソレーラ", "キャンピングシェルターカーモ",
-    "スパイガジェット", "スパイガジェット ソレーラ", "スパイガジェット ベッチュー"
-  ]
+    "キャンピングシェルター", "キャンピングシェルター ソレーラ", "キャンピングシェルター CREM",
+    "スパイガジェット", "スパイガジェット ソレーラ", "スパイガジェット 繚", 
+    "24式張替傘・甲", "24式張替傘・乙", 
+    "オーダーシェルターレプリカ"
+  ], 
+  "ブラスター": [
+    "ノヴァブラスター", "ノヴァブラスター ネオ", 
+    "ホットブラスター", "ホットブラスター カスタム", "ホットブラスター 艶", 
+    "ロングブラスター", "ロングブラスター カスタム", 
+    "クラッシュブラスター", "クラッシュブラスター ネオ", 
+    "ラピッドブラスター", "ラピッドブラスター デコ", 
+    "Rブラスターエリート", "Rブラスターエリート デコ", "Rブラスターエリート WNTR",
+    "S-BLAST92", "S-BLAST91", 
+    "オーダーブラスターレプリカ" 
+  ],
+  "フデ": [
+    "パブロ", "パブロ・ヒュー", 
+    "ホクサイ", "ホクサイ・ヒュー", "ホクサイ彗", 
+    "フィンセント", "フィンセント ・ヒュー", "フィンセント BRNZ", 
+    "オーダーブラシレプリカ"
+  ],
+  "ストリンガー": [
+    "トライストリンガー", "トライストリンガー コラボ", "トライストリンガー燈", 
+    "LACT-450", "LACT-450 デコ", "LACT-450 MILK", 
+    "フルイドV", "フルイドV カスタム", 
+    "オーダーストリンガーレプリカ"
+  ],
+  "ワイパー": [
+    "ジムワイパー", "ジムワイパー ・ヒュー", "ジムワイパー封", 
+    "ドライブワイパー", "ドライブワイパー デコ", "ドライブワイパー RUST", 
+    "", "デンタルワイパー ミント", "デンタルワイパー スミ", 
+    "オーダーワイパーレプリカ"
+  ],
 };
 
 const DATASET_STORAGE_KEY = 'spla2_datasets_v1';
 const CURRENT_STATE_STORAGE_KEY = 'spla2_current_state_v1';
+
+const RATING_STORAGE_KEY = 'spla2_weapon_ratings_v1';
+let weaponRatings = {}; // { [weaponName]: 1 | 2 | 3 | 4 | 5 }（未設定はなし/0）
+let activeRatingFilter = 'all'; // 'all' | 0 | 1 | 2 | 3 | 4 | 5
 
 let datasets = [
   { id: 1, name: "データセット 1", data: null },
@@ -116,12 +143,15 @@ document.addEventListener('DOMContentLoaded', () => {
       itemsDiv.className = 'category-items';
 
       weapons.forEach(weapon => {
+        if (!weapon) return; // ワイパー配列内の空文字をスキップ
         const id = `w_${weaponIdCounter++}`;
         const item = document.createElement('div');
         item.className = 'weapon-item';
+        item.dataset.weapon = weapon;
         item.innerHTML = `
           <input type="checkbox" class="weapon-cb cat-cb-${catName}" id="${id}" value="${weapon}" checked>
           <label for="${id}">${weapon}</label>
+          <div class="weapon-rating" data-weapon="${weapon}" aria-label="${weapon}の星評価"></div>
         `;
 
         const cbInput = item.querySelector('input');
@@ -131,6 +161,9 @@ document.addEventListener('DOMContentLoaded', () => {
             autoSaveCurrentState();
           });
         }
+
+        const ratingEl = item.querySelector('.weapon-rating');
+        renderWeaponStars(ratingEl, weapon);
 
         itemsDiv.appendChild(item);
       });
@@ -144,6 +177,9 @@ document.addEventListener('DOMContentLoaded', () => {
   loadDatasetsFromStorage();
   renderDatasets();
   loadCurrentState(); // 再読み込み時に保存されていたチェック状態を復元
+  loadRatingsFromStorage();
+  refreshAllWeaponStars();
+  applyRatingFilter();
 });
 
 // 現在のチェック状態を保存（ローカルストレージへ保存）
@@ -353,6 +389,91 @@ function resetToDefault() {
   if (confirm('武器の選択状態を初期状態（全選択）に戻しますか？')) {
     toggleAll(true);
     showToast('選択状態をリセットしました');
+  }
+}
+
+function renderWeaponStars(container, weaponName) {
+  if (!container) return;
+  const current = weaponRatings[weaponName] || 0;
+  container.innerHTML = '';
+
+  for (let star = 1; star <= 5; star++) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = `star-btn ${star <= current ? 'active' : ''}`;
+    btn.textContent = '★';
+    btn.title = `星${star}に設定（同じ星を押すと解除）`;
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      setWeaponRating(weaponName, star);
+    });
+    container.appendChild(btn);
+  }
+}
+
+function setWeaponRating(weaponName, star) {
+  if (weaponRatings[weaponName] === star) {
+    delete weaponRatings[weaponName];
+  } else {
+    weaponRatings[weaponName] = star;
+  }
+  saveRatingsToStorage();
+  refreshAllWeaponStars();
+  applyRatingFilter();
+}
+
+function refreshAllWeaponStars() {
+  document.querySelectorAll('.weapon-rating').forEach(el => {
+    renderWeaponStars(el, el.dataset.weapon);
+  });
+}
+
+function setRatingFilter(rating) {
+  activeRatingFilter = rating;
+  document.querySelectorAll('#ratingFilter .filter-btn').forEach(btn => {
+    const val = btn.dataset.rating;
+    const isMatch = (rating === 'all' && val === 'all') || String(rating) === val;
+    btn.classList.toggle('active', isMatch);
+  });
+  applyRatingFilter();
+}
+
+function applyRatingFilter() {
+  document.querySelectorAll('.weapon-item').forEach(item => {
+    const weapon = item.dataset.weapon;
+    const rating = weaponRatings[weapon] || 0;
+    const visible =
+      activeRatingFilter === 'all' ||
+      (activeRatingFilter === 0 && rating === 0) ||
+      rating === Number(activeRatingFilter);
+    item.classList.toggle('is-hidden', !visible);
+  });
+
+  // 絞り込み結果が0件のカテゴリは閉じる
+  document.querySelectorAll('.weapon-container details').forEach(details => {
+    const visibleCount = details.querySelectorAll('.weapon-item:not(.is-hidden)').length;
+    if (activeRatingFilter !== 'all') {
+      details.open = visibleCount > 0;
+    }
+  });
+}
+
+function saveRatingsToStorage() {
+  try {
+    localStorage.setItem(RATING_STORAGE_KEY, JSON.stringify(weaponRatings));
+  } catch (e) {
+    console.error('星評価の保存エラー:', e);
+  }
+}
+
+function loadRatingsFromStorage() {
+  try {
+    const saved = localStorage.getItem(RATING_STORAGE_KEY);
+    if (saved) {
+      weaponRatings = JSON.parse(saved) || {};
+    }
+  } catch (e) {
+    console.error('星評価の読み込みエラー:', e);
   }
 }
 

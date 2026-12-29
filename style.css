@@ -86,6 +86,43 @@ h1 {
   margin-bottom: 14px;
 }
 
+/* 星絞り込みバー */
+.rating-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 14px;
+}
+
+.filter-label {
+  font-size: 0.78rem;
+  color: #aaaaaa;
+  margin-right: 4px;
+}
+
+.filter-btn {
+  background-color: #242424;
+  color: #dddddd;
+  border: 1px solid #3a3a3a;
+  border-radius: 6px;
+  padding: 5px 8px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.filter-btn:hover {
+  background-color: #333333;
+}
+
+.filter-btn.active {
+  background-color: #ccc500;
+  color: #000000;
+  border-color: #ccc500;
+}
+
 .sub-btn {
   font-size: 0.8rem;
   padding: 9px 0;
@@ -308,6 +345,31 @@ h1 {
     overflow-wrap: break-word; /* 極端に長い連続文字の場合は枠内で折り返し */
     line-height: 1.35;
   }
+}
+
+.weapon-rating {
+  display: inline-flex;
+  gap: 1px;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.star-btn {
+  background: none;
+  border: none;
+  padding: 0 1px;
+  font-size: 0.85rem;
+  line-height: 1;
+  color: #555555;
+  cursor: pointer;
+}
+
+.star-btn.active {
+  color: #f5d000;
+}
+
+.weapon-item.is-hidden {
+  display: none;
 }
 
 /* トースト通知 */
